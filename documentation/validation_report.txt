@@ -1,0 +1,42 @@
+TORONTO ISLAND FERRY DATA VALIDATION REPORT
+=======================================================
+Dataset: ferry_tickets_feature_engineered.csv
+Total_Original_Records: 261538
+Total_Columns: 27
+Missing_Values_Total: 1
+Missing_Values_By_Column: {'Timestamp': 0, '_id': 0, 'Redemption Count': 0, 'Sales Count': 0, 'Time_Difference': 1, 'Sales Count_Outlier': 0, 'Redemption Count_Outlier': 0, 'Year': 0, 'Month': 0, 'Month_Name': 0, 'Day': 0, 'Day_of_Week': 0, 'Day_Name': 0, 'Hour': 0, 'Minute': 0, 'Date': 0, 'Day_Type': 0, 'Season': 0, 'Time_Period': 0, 'Demand_Period': 0, 'Sales_Rolling_1H': 0, 'Redemption_Rolling_1H': 0, 'Sales_Rolling_4H': 0, 'Redemption_Rolling_4H': 0}
+Duplicate_Rows: 0
+Duplicate_Timestamps: 0
+Duplicate_IDs: 0
+Invalid_Timestamps: 0
+Chronological_Order: True
+Start_Timestamp: 2015-05-01 13:30:00
+End_Timestamp: 2025-12-21 22:30:00
+Unique_Recorded_Dates: 3882
+Unique_Recorded_Hours: 24
+Gaps_Over_15_Minutes: 25275
+Negative_Sales: 0
+Negative_Redemptions: 0
+Outlier_Statistics: {'Sales Count': {'Q1': 3.0, 'Q3': 48.0, 'IQR': 45.0, 'Lower_Bound': -64.5, 'Upper_Bound': 115.5, 'Outlier_Count': 32626}, 'Redemption Count': {'Q1': 3.0, 'Q3': 40.0, 'IQR': 37.0, 'Lower_Bound': -52.5, 'Upper_Bound': 95.5, 'Outlier_Count': 36857}}
+Data_Consistency: {'Hour_Mismatches': 0, 'Year_Mismatches': 0, 'Date_Mismatches': 0}
+
+OUTLIER DETAILS
+
+Sales Count
+Q1: 3.0
+Q3: 48.0
+IQR: 45.0
+Lower_Bound: -64.5
+Upper_Bound: 115.5
+Outlier_Count: 32626
+
+Redemption Count
+Q1: 3.0
+Q3: 40.0
+IQR: 37.0
+Lower_Bound: -52.5
+Upper_Bound: 95.5
+Outlier_Count: 36857
+
+NOTE: Outliers and timestamp gaps require investigation. They are not automatically errors.
+This report does not establish actual passenger movement or ferry capacity utilization.

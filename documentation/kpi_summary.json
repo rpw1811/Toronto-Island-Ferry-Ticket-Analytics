@@ -1,0 +1,14 @@
+{
+    "Total_Tickets_Sold": 12972051,
+    "Total_Tickets_Redeemed": 12785293,
+    "Total_Valid_Records": 261538,
+    "Average_Sales_Per_Record": 49.6,
+    "Average_Redemptions_Per_Record": 48.89,
+    "Net_Recorded_Ticket_Activity": 186758,
+    "Peak_Sales_Hour": 12,
+    "Peak_Redemption_Hour": 12,
+    "Weekday_Average_Sales_Per_Record": 41.18,
+    "Weekend_Average_Sales_Per_Record": 70.65,
+    "Average_Daily_Sales": 3341.59,
+    "Average_Daily_Redemptions": 3293.48
+}
