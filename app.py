@@ -20,7 +20,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 DATA_FILE = (
     BASE_DIR
-    / "data"
+    / "Data"
     / "processed"
     / "ferry_tickets_feature_engineered.csv.gz"
 )
